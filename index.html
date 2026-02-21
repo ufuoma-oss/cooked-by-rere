@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cooked by Rere - Home-Cooked Meals Made with Love</title>
+    <meta name="description" content="Home-cooked meals made with love. Fresh ingredients, authentic flavors. $15 Lunch Special Tuesday & Thursday. Order online for delivery in Arlington, TX.">
+    <meta name="keywords" content="cooked by rere, home cooked meals, food delivery arlington, lunch special, homemade food">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./favicon.png">
+    <link rel="apple-touch-icon" href="./favicon.png">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://cooked-by-rere.vercel.app/">
+    <meta property="og:title" content="Cooked by Rere - Home-Cooked Meals Made with Love">
+    <meta property="og:description" content="Home-cooked meals made with love. $15 Lunch Special Tuesday & Thursday. Order online for delivery in Arlington, TX.">
+    <meta property="og:image" content="https://cooked-by-rere.vercel.app/favicon.png">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://cooked-by-rere.vercel.app/">
+    <meta name="twitter:title" content="Cooked by Rere - Home-Cooked Meals Made with Love">
+    <meta name="twitter:description" content="Home-cooked meals made with love. $15 Lunch Special Tuesday & Thursday. Order online for delivery in Arlington, TX.">
+    <meta name="twitter:image" content="https://cooked-by-rere.vercel.app/favicon.png">
+    
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#E62129">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <style>
+      header.scrolled { background-color: var(--primary-color); }
+      .hero-price { font-size: 5rem; font-weight: 800; color: #E62129; line-height: 1; }
+      .order-btn {
+        background-color: #E62129; color: white; padding: 10px 24px;
+        border-radius: 50px; font-weight: 600; text-transform: uppercase;
+        text-decoration: none; display: inline-block;
+        transition: all 0.3s ease; border: 2px solid #E62129; font-size: 0.9rem;
+      }
+      .order-btn:hover { background-color: transparent; color: white; }
+      .menu-btn {
+        background-color: transparent; color: white; padding: 10px 24px;
+        border-radius: 50px; font-weight: 600; text-transform: uppercase;
+        text-decoration: none; display: inline-block; transition: all 0.3s ease;
+        border: 2px solid white; font-size: 0.9rem;
+      }
+      .menu-btn:hover { background-color: white; color: #E62129; }
+      .menu-item-tag {
+        background-color: #E62129; color: white; padding: 10px 24px;
+        border-radius: 25px; font-size: 1rem; font-weight: 600;
+        display: inline-block; margin: 8px;
+      }
+      .info-card {
+        background: white; border-radius: 15px; padding: 30px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.1); height: 100%;
+        text-align: center;
+      }
+      .info-card i { font-size: 3rem; color: #E62129; margin-bottom: 20px; }
+      .tap-call-btn {
+        display: inline-flex; align-items: center; gap: 10px;
+        background-color: #E62129; color: white; padding: 18px 35px;
+        border-radius: 50px; font-weight: 700; font-size: 1.3rem;
+        text-decoration: none; transition: all 0.3s ease;
+      }
+      .tap-call-btn:hover { background-color: #c41e26; color: white; }
+    </style>
+  </head>
+  <body>
+
+    <!-- Loader -->
+    <div class="loader">
+      <i class="fas fa-utensils loader-icone"></i>
+      <p>Cooked by Rere</p>
+      <div class="loader-ellipses"><span></span><span></span><span></span></div>
+    </div>
+
+    <!-- Header -->
+    <header>
+      <div class="container header my-3 d-none d-lg-flex">
+        <div class="logo">
+          <a href="./index.html">
+            <i class="fa fa-utensils me-3"></i>
+            <h1 class="mb-0">Cooked by Rere</h1>
+          </a>
+        </div>
+        <div class="menus">
+          <ul class="d-flex mb-0">
+            <li class="list-unstyled py-2"><a class="text-decoration-none text-uppercase p-4" href="./index.html">Home</a></li>
+            <li class="list-unstyled py-2"><a class="text-decoration-none text-uppercase p-4" href="#menu">Menu</a></li>
+            <li class="list-unstyled py-2"><a class="text-decoration-none text-uppercase p-4" href="#order">Order</a></li>
+            <li class="list-unstyled py-2"><a class="text-decoration-none text-uppercase p-4" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="icons">
+          <a class="text-decoration-none" href="tel:4699848214"><i class="fa fa-phone me-3"></i></a>
+        </div>
+      </div>
+
+      <!-- Mobile Header -->
+      <div class="d-flex justify-content-around py-3 align-items-center d-lg-none">
+        <div id="hamburger"><i class="fa fa-2x fa-bars me-3 text-white"></i></div>
+        <div class="logo">
+          <a href="./index.html" style="display:flex;align-items:center;">
+            <i class="fa fa-utensils me-2" style="color:white;"></i>
+            <span style="color:white;font-size:1.2rem;font-weight:800;">Cooked by Rere</span>
+          </a>
+        </div>
+        <div class="icons">
+          <a class="text-decoration-none" href="tel:4699848214"><i class="fa fa-phone me-3"></i></a>
+        </div>
+        <div class="position-fixed w-75 bg-white h-100 top-0 start-0" id="mobile-menu">
+          <div id="hamburger-cross" class="d-flex justify-content-end align-items-center py-2">
+            <i class="fa fa-2x fa-plus me-3"></i>
+          </div>
+          <div class="menus">
+            <ul class="d-flex flex-column ps-2 mb-0 mt-4">
+              <li class="list-unstyled py-2"><a class="text-dark text-decoration-none text-uppercase p-4" href="./index.html">Home</a></li>
+              <li class="list-unstyled py-2"><a class="text-dark text-decoration-none text-uppercase p-4" href="#menu">Menu</a></li>
+              <li class="list-unstyled py-2"><a class="text-dark text-decoration-none text-uppercase p-4" href="#order">Order</a></li>
+              <li class="list-unstyled py-2"><a class="text-dark text-decoration-none text-uppercase p-4" href="#contact">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </header>
+    
+    <main>
+      <!-- Hero Section -->
+      <section class="banner py-5">
+        <div class="container py-5">
+          <div class="row align-items-center">
+            <div class="col-md-6 banner-content pe-5">
+              <h1 class="hero-price">$15</h1>
+              <h2 class="text-white mb-3">Lunch Special</h2>
+              <p class="text-white mb-2" style="font-size: 1.3rem;"><strong>Tuesday & Thursday</strong></p>
+              <p class="text-white mb-4" style="font-size: 1.2rem;">Home-cooked meals made with love from <strong>Cooked by Rere</strong></p>
+              <div class="d-flex align-items-center gap-3">
+                <a href="tel:4699848214" class="order-btn">Order Now</a>
+                <a href="#menu" class="menu-btn">View Menu</a>
+              </div>
+            </div>
+            <div class="col-md-6 banner-img text-center mt-4">
+              <img class="img img-fluid" src="./assets/images/banner-img.png" alt="Cooked by Rere">
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      <!-- Services Section -->
+      <section class="services my-5 py-5">
+        <div class="container">
+          <div class="row gy-4">
+            <div class="col-md-4">
+              <div class="cards px-4 py-5">
+                <div class="anim-layer"></div>
+                <div class="icon"><i class="fa fa-3x fa-truck mb-4"></i></div>
+                <div class="heading"><h5>Delivery</h5></div>
+                <div class="para"><p>5 Mile Radius • 2 Plate Minimum</p></div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="cards px-4 py-5">
+                <div class="anim-layer"></div>
+                <div class="icon"><i class="fa fa-3x fa-clock mb-4"></i></div>
+                <div class="heading"><h5>Order Notice</h5></div>
+                <div class="para"><p>1 Hour Notice • Big Orders 24hrs Ahead</p></div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="cards px-4 py-5">
+                <div class="anim-layer"></div>
+                <div class="icon"><i class="fa fa-3x fa-comment-dots mb-4"></i></div>
+                <div class="heading"><h5>Text Anytime</h5></div>
+                <div class="para"><p>Questions? Text us anytime!</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Menu Section -->
+      <section id="menu" class="py-5 my-5" style="background-color: #f8f9fa;">
+        <div class="container">
+          <div class="text-center mb-4">
+            <img src="./assets/images/menu-image.jpeg" alt="Menu" class="img-fluid" style="max-width: 300px;">
+          </div>
+          <div class="section-title text-center mb-5">
+            <h5 style="font-family: 'Pacifico', cursive; color: #E62129;">Our Full Menu</h5>
+            <h2 class="display-5 fw-bold">Fresh, Homemade & Made with Love</h2>
+          </div>
+          <div class="row justify-content-center">
+            <div class="col-lg-10 text-center">
+              <div class="menu-items mb-5">
+                <span class="menu-item-tag">Quesadillas</span>
+                <span class="menu-item-tag">Wings</span>
+                <span class="menu-item-tag">Phillys</span>
+                <span class="menu-item-tag">Philly Fries</span>
+                <span class="menu-item-tag">Pork Chop</span>
+                <span class="menu-item-tag">Taco Salads</span>
+                <span class="menu-item-tag">Hamburgers</span>
+                <span class="menu-item-tag">Rotel Fries</span>
+                <span class="menu-item-tag">Rere-On-A-Stick</span>
+                <span class="menu-item-tag">& More!</span>
+              </div>
+              <a href="tel:4699848214" class="order-btn" style="color: white;">
+                <i class="fas fa-phone me-2"></i>Call to Order
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Order Section -->
+      <section id="order" class="py-5" style="background: linear-gradient(135deg, #E62129 0%, #c41e26 100%);">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-lg-6 text-white text-center text-lg-start mb-5 mb-lg-0">
+              <h2 class="display-4 fw-bold mb-4">Ready to Order?</h2>
+              <p class="lead mb-4">Tap the button below to call or text us to place your order!</p>
+              <div class="d-flex flex-wrap gap-3">
+                <a href="tel:4699848214" class="tap-call-btn">
+                  <i class="fas fa-phone-alt"></i> Call
+                </a>
+                <a href="sms:4699848214" class="tap-call-btn">
+                  <i class="fas fa-comment"></i> Text
+                </a>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="info-card">
+                <i class="fas fa-clock"></i>
+                <h4>Order Hours</h4>
+                <p class="mb-2"><strong>Closed Sunday & Monday</strong></p>
+                <p class="text-muted">Open Tuesday - Saturday</p>
+                <hr>
+                <p class="mb-0"><i class="fas fa-comment me-2" style="color: #E62129;"></i><strong>Text Anytime!</strong></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Important Info Section -->
+      <section class="py-5 my-5">
+        <div class="container">
+          <div class="section-title text-center mb-5">
+            <h5 style="font-family: 'Pacifico', cursive; color: #E62129;">Important Info</h5>
+            <h2 class="display-5 fw-bold">What You Need to Know</h2>
+          </div>
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-3">
+              <div class="info-card">
+                <i class="fas fa-motorcycle"></i>
+                <h4>Delivery</h4>
+                <p class="mb-0">5 Mile Radius<br><strong>2 Plate Minimum</strong></p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="info-card">
+                <i class="fas fa-hourglass-half"></i>
+                <h4>Order Notice</h4>
+                <p class="mb-0"><strong>1 Hour Notice</strong><br>on all orders</p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="info-card">
+                <i class="fas fa-users"></i>
+                <h4>Big Orders</h4>
+                <p class="mb-0"><strong>Text 24hrs Ahead</strong><br>for large orders</p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="info-card">
+                <i class="fas fa-map-marker-alt"></i>
+                <h4>Location</h4>
+                <p class="mb-0">Green Oaks & Collins<br><strong>Arlington, TX</strong></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section class="about-us py-5 my-5">
+        <div class="container">
+          <div class="row gy-5 g-lg-5 align-items-center">
+            <div class="col-lg-6 about-img-box">
+              <div class="row g-3">
+                <div class="col-6"><img class="img-fluid rounded w-100" src="./assets/images/about-1-new.jpg"></div>
+                <div class="col-6 text-right"><img class="img-fluid rounded w-75" src="./assets/images/about-2-new.jpg"></div>
+                <div class="col-6 text-end"><img class="img-fluid rounded w-75" src="./assets/images/about-3-new.jpg"></div>
+                <div class="col-6 text-end"><img class="img-fluid rounded w-100" src="./assets/images/about-4-new.jpg"></div>
+              </div>
+            </div>
+            <div class="col-lg-6 about-content">
+              <h5 class="section-title">About Us</h5>
+              <h2 class="mb-4">Welcome to <i class="fa fa-utensils me-2" style="color: #E62129;"></i>Cooked by Rere</h2>
+              <p class="mb-4">Home-cooked meals made with love. Fresh ingredients, authentic flavors - just like grandma used to make!</p>
+              <p class="mb-4">Every dish is prepared fresh daily with care and attention. We believe in serving food that warms your soul.</p>
+              <div class="row g-4 mb-4 about-extra">
+                <div class="col-sm-6">
+                  <div class="d-flex align-items-center px-3 about-experience">
+                    <h1 class="flex-shrink-0 mb-0" style="color: #E62129;">♥</h1>
+                    <div class="ps-4">
+                      <p class="mb-0 text-white">Made with</p>
+                      <h6 class="text-uppercase mb-0 text-white">Love</h6>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="d-flex align-items-center px-3 about-popular">
+                    <h1 class="flex-shrink-0 mb-0" style="color: #E62129;">✓</h1>
+                    <div class="ps-4">
+                      <p class="mb-0 text-white">Always</p>
+                      <h6 class="text-uppercase mb-0 text-white">Fresh</h6>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <a href="tel:4699848214" class="order-btn" style="color: white;">
+                <i class="fas fa-phone me-2"></i>Order Now
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="py-5" style="background-color: #f8f9fa;">
+        <div class="container">
+          <div class="section-title text-center mb-5">
+            <h5 style="font-family: 'Pacifico', cursive; color: #E62129;">Get in Touch</h5>
+            <h2 class="display-5 fw-bold">Contact Us</h2>
+          </div>
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="info-card">
+                <i class="fas fa-phone"></i>
+                <h4>Call or Text</h4>
+                <a href="tel:4699848214" style="color: #E62129; font-size: 1.2rem; font-weight: 700;">469-984-8214</a>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="info-card">
+                <i class="fas fa-map-marker-alt"></i>
+                <h4>Location</h4>
+                <p class="mb-0">Green Oaks & Collins<br>Arlington, TX</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="info-card">
+                <i class="fas fa-clock"></i>
+                <h4>Hours</h4>
+                <p class="mb-0"><strong>Closed:</strong> Sunday & Monday<br><strong>Open:</strong> Tue - Sat</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-5">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4 mb-4 mb-lg-0">
+            <h4 style="color: white; font-family: 'Pacifico', cursive; margin-bottom: 20px;">Cooked by Rere</h4>
+            <p>Home-cooked meals made with love. Fresh ingredients, authentic flavors.</p>
+          </div>
+          <div class="col-lg-4 mb-4 mb-lg-0">
+            <h5 class="text-white mb-4">Quick Links</h5>
+            <ul class="list-unstyled">
+              <li class="mb-2"><a href="#menu" class="text-decoration-none" style="color: #bcbac1;">Menu</a></li>
+              <li class="mb-2"><a href="#order" class="text-decoration-none" style="color: #bcbac1;">Order</a></li>
+              <li class="mb-2"><a href="#contact" class="text-decoration-none" style="color: #bcbac1;">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-4">
+            <h5 class="text-white mb-4">Contact</h5>
+            <p><i class="fas fa-phone me-2" style="color: #E62129;"></i> 469-984-8214</p>
+            <p><i class="fas fa-map-marker-alt me-2" style="color: #E62129;"></i> Green Oaks & Collins, Arlington, TX</p>
+            <p><i class="fas fa-clock me-2" style="color: #E62129;"></i> Closed Sunday & Monday</p>
+            <div class="mt-3">
+              <a href="https://www.tiktok.com/@rere60118" target="_blank" style="color: #bcbac1; margin-right: 15px; font-size: 1.3rem;"><i class="fab fa-tiktok"></i></a>
+              <a href="https://www.instagram.com/_1lady10hands601_" target="_blank" style="color: #bcbac1; font-size: 1.3rem;"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+        <hr style="border-color: #3a3a3a; margin: 30px 0;">
+        <div class="text-center">
+          <p class="mb-0">&copy; 2026 Cooked by Rere. All rights reserved. Made with <i class="fas fa-heart" style="color: #E62129;"></i></p>
+        </div>
+      </div>
+    </footer>
+
+    <a href="#" id="back-to-top"><i class="fas fa-chevron-up"></i></a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      // Loader
+      const loader = document.querySelector('.loader');
+      setTimeout(() => {
+        loader.style.opacity = '0';
+        loader.style.display = 'none';
+      }, 2000);
+
+      // Mobile menu
+      var getHamburgerIcon = document.getElementById("hamburger");
+      var getHamburgerCrossIcon = document.getElementById("hamburger-cross");
+      var getMobileMenu = document.getElementById("mobile-menu");
+
+      getHamburgerIcon.addEventListener("click", function () {
+        getMobileMenu.style.transform = "translateX(0%)";
+      });
+
+      getHamburgerCrossIcon.addEventListener("click", function () {
+        getMobileMenu.style.transform = "translateX(-100%)";
+      });
+
+      document.addEventListener("click", function(event) {
+        var isClickInsideMenu = getMobileMenu.contains(event.target);
+        var isClickOnIcon = getHamburgerIcon.contains(event.target);
+        if (!isClickInsideMenu && !isClickOnIcon) {
+          getMobileMenu.style.transform = "translateX(-100%)";
+        }
+      });
+
+      // Header scroll
+      const header = document.querySelector('header');
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 10) {
+          header.classList.add('scrolled');
+        } else {
+          header.classList.remove('scrolled');
+        }
+      });
+    </script>
+  </body>
+</html>
